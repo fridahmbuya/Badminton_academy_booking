@@ -1,0 +1,7 @@
+
+# pytest is needed only to run the tests
+pytest>=8.0
+
+# Streamlit is needed only for the web dashboard
+streamlit>=1.30
+

@@ -1,0 +1,8 @@
+# CFK Badminton Academy colours: bright blue, a little red (the red is added in app.py).
+[theme]
+base = "light"
+primaryColor = "#0A5CFF"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EAF1FF"
+textColor = "#0B1F44"
+font = "sans serif"

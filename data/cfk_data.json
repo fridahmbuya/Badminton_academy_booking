@@ -1,0 +1,2028 @@
+{
+  "version": 1,
+  "counters": {
+    "P": 14,
+    "C": 3,
+    "B": 96,
+    "T": 90
+  },
+  "players": [
+    {
+      "id": "P001",
+      "name": "Aisha Nakato",
+      "phone": "0700000000",
+      "skill_level": "beginner"
+    },
+    {
+      "id": "P002",
+      "name": "Brian Okello",
+      "phone": "0700007919",
+      "skill_level": "intermediate"
+    },
+    {
+      "id": "P003",
+      "name": "Charity Namuli",
+      "phone": "0700015838",
+      "skill_level": "advanced"
+    },
+    {
+      "id": "P004",
+      "name": "David Mugisha",
+      "phone": "0700023757",
+      "skill_level": "beginner"
+    },
+    {
+      "id": "P005",
+      "name": "Esther Akello",
+      "phone": "0700031676",
+      "skill_level": "intermediate"
+    },
+    {
+      "id": "P006",
+      "name": "Felix Ssemwogerere",
+      "phone": "0700039595",
+      "skill_level": "advanced"
+    },
+    {
+      "id": "P007",
+      "name": "Grace Atim",
+      "phone": "0700047514",
+      "skill_level": "beginner"
+    },
+    {
+      "id": "P008",
+      "name": "Hassan Kiggundu",
+      "phone": "0700055433",
+      "skill_level": "intermediate"
+    },
+    {
+      "id": "P009",
+      "name": "Irene Nabirye",
+      "phone": "0700063352",
+      "skill_level": "beginner"
+    },
+    {
+      "id": "P010",
+      "name": "Joseph Opio",
+      "phone": "0700071271",
+      "skill_level": "advanced"
+    },
+    {
+      "id": "P011",
+      "name": "Kevin Mwesigwa",
+      "phone": "0700079190",
+      "skill_level": "intermediate"
+    },
+    {
+      "id": "P012",
+      "name": "Linda Achieng",
+      "phone": "0700087109",
+      "skill_level": "beginner"
+    },
+    {
+      "id": "P013",
+      "name": "Moses Tumusiime",
+      "phone": "0700095028",
+      "skill_level": "advanced"
+    },
+    {
+      "id": "P014",
+      "name": "Naomi Auma",
+      "phone": "0700102947",
+      "skill_level": "beginner"
+    }
+  ],
+  "coaches": [
+    {
+      "id": "C001",
+      "name": "Coach Patrick",
+      "phone": "0700050000",
+      "specialisation": "singles"
+    },
+    {
+      "id": "C002",
+      "name": "Coach Rita",
+      "phone": "0700054003",
+      "specialisation": "doubles"
+    },
+    {
+      "id": "C003",
+      "name": "Coach Samuel",
+      "phone": "0700058006",
+      "specialisation": "fitness and footwork"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "B001",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-07T08:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P009"
+      ]
+    },
+    {
+      "id": "B002",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-07T09:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P010"
+      ]
+    },
+    {
+      "id": "B003",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-07T13:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P002",
+        "P005"
+      ]
+    },
+    {
+      "id": "B004",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-07T16:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P006"
+      ]
+    },
+    {
+      "id": "B005",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-07T18:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P009"
+      ]
+    },
+    {
+      "id": "B006",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-07T18:00",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P011"
+      ]
+    },
+    {
+      "id": "B007",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-07T18:00",
+      "status": "confirmed",
+      "coach": "C003",
+      "players": [
+        "P014"
+      ]
+    },
+    {
+      "id": "B008",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-07T18:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P002"
+      ]
+    },
+    {
+      "id": "B009",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-07T19:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P012"
+      ]
+    },
+    {
+      "id": "B010",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-07T19:30",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P010"
+      ]
+    },
+    {
+      "id": "B011",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-07T19:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P004"
+      ]
+    },
+    {
+      "id": "B012",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-07T20:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P008"
+      ]
+    },
+    {
+      "id": "B013",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-08T08:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P010"
+      ]
+    },
+    {
+      "id": "B014",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-08T10:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P008",
+        "P009"
+      ]
+    },
+    {
+      "id": "B015",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-08T13:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P008"
+      ]
+    },
+    {
+      "id": "B016",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-08T13:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P013",
+        "P009"
+      ]
+    },
+    {
+      "id": "B017",
+      "type": "full_court",
+      "court": 1,
+      "start": "2026-12-08T16:30",
+      "status": "confirmed",
+      "booked_by": "P003",
+      "players": [
+        "P003",
+        "P008",
+        "P001"
+      ]
+    },
+    {
+      "id": "B018",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-08T17:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P014",
+        "P002"
+      ]
+    },
+    {
+      "id": "B019",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-08T18:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P001"
+      ]
+    },
+    {
+      "id": "B020",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-08T18:00",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P013"
+      ]
+    },
+    {
+      "id": "B021",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-08T18:00",
+      "status": "confirmed",
+      "coach": "C003",
+      "players": [
+        "P011"
+      ]
+    },
+    {
+      "id": "B022",
+      "type": "full_court",
+      "court": 2,
+      "start": "2026-12-08T18:30",
+      "status": "confirmed",
+      "booked_by": "P014",
+      "players": [
+        "P014",
+        "P008",
+        "P012"
+      ]
+    },
+    {
+      "id": "B023",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-08T19:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P006"
+      ]
+    },
+    {
+      "id": "B024",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-08T20:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P010"
+      ]
+    },
+    {
+      "id": "B025",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-08T20:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P004",
+        "P007"
+      ]
+    },
+    {
+      "id": "B026",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-08T20:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P001"
+      ]
+    },
+    {
+      "id": "B027",
+      "type": "full_court",
+      "court": 1,
+      "start": "2026-12-09T08:00",
+      "status": "confirmed",
+      "booked_by": "P011",
+      "players": [
+        "P011",
+        "P004",
+        "P008"
+      ]
+    },
+    {
+      "id": "B028",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-09T08:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P013"
+      ]
+    },
+    {
+      "id": "B029",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-09T09:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P003",
+        "P007"
+      ]
+    },
+    {
+      "id": "B030",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-09T10:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P014"
+      ]
+    },
+    {
+      "id": "B031",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-09T11:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P008"
+      ]
+    },
+    {
+      "id": "B032",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-09T12:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P009"
+      ]
+    },
+    {
+      "id": "B033",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-09T14:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P004"
+      ]
+    },
+    {
+      "id": "B034",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-09T15:00",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P008"
+      ]
+    },
+    {
+      "id": "B035",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-09T17:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P014"
+      ]
+    },
+    {
+      "id": "B036",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-09T18:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P013",
+        "P009"
+      ]
+    },
+    {
+      "id": "B037",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-09T18:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P002"
+      ]
+    },
+    {
+      "id": "B038",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-09T19:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P006"
+      ]
+    },
+    {
+      "id": "B039",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-09T19:00",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P007"
+      ]
+    },
+    {
+      "id": "B040",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-09T19:30",
+      "status": "confirmed",
+      "coach": "C003",
+      "players": [
+        "P009"
+      ]
+    },
+    {
+      "id": "B041",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-09T20:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P011"
+      ]
+    },
+    {
+      "id": "B042",
+      "type": "full_court",
+      "court": 3,
+      "start": "2026-12-09T20:30",
+      "status": "confirmed",
+      "booked_by": "P007",
+      "players": [
+        "P007",
+        "P001",
+        "P005"
+      ]
+    },
+    {
+      "id": "B043",
+      "type": "full_court",
+      "court": 4,
+      "start": "2026-12-10T08:00",
+      "status": "confirmed",
+      "booked_by": "P013",
+      "players": [
+        "P013",
+        "P002",
+        "P005"
+      ]
+    },
+    {
+      "id": "B044",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-10T11:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P002",
+        "P001"
+      ]
+    },
+    {
+      "id": "B045",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-10T12:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P011"
+      ]
+    },
+    {
+      "id": "B046",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-10T13:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P007"
+      ]
+    },
+    {
+      "id": "B047",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-10T15:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P012"
+      ]
+    },
+    {
+      "id": "B048",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-10T17:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P001"
+      ]
+    },
+    {
+      "id": "B049",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-10T17:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P005"
+      ]
+    },
+    {
+      "id": "B050",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-10T18:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P002",
+        "P003"
+      ]
+    },
+    {
+      "id": "B051",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-10T18:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P014",
+        "P009"
+      ]
+    },
+    {
+      "id": "B052",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-10T18:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P001"
+      ]
+    },
+    {
+      "id": "B053",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-10T19:00",
+      "status": "cancelled",
+      "coach": null,
+      "players": [
+        "P013"
+      ]
+    },
+    {
+      "id": "B054",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-10T19:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P005",
+        "P004"
+      ]
+    },
+    {
+      "id": "B055",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-10T19:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P008"
+      ]
+    },
+    {
+      "id": "B056",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-10T20:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P012"
+      ]
+    },
+    {
+      "id": "B057",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-10T20:30",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P007"
+      ]
+    },
+    {
+      "id": "B058",
+      "type": "full_court",
+      "court": 3,
+      "start": "2026-12-11T10:00",
+      "status": "confirmed",
+      "booked_by": "P005",
+      "players": [
+        "P005",
+        "P009",
+        "P014"
+      ]
+    },
+    {
+      "id": "B059",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-11T10:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P012"
+      ]
+    },
+    {
+      "id": "B060",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-11T11:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P008",
+        "P007"
+      ]
+    },
+    {
+      "id": "B061",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-11T14:30",
+      "status": "cancelled",
+      "coach": "C001",
+      "players": [
+        "P003"
+      ]
+    },
+    {
+      "id": "B062",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-11T15:00",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P011"
+      ]
+    },
+    {
+      "id": "B063",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-11T16:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P006"
+      ]
+    },
+    {
+      "id": "B064",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-11T16:30",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P010"
+      ]
+    },
+    {
+      "id": "B065",
+      "type": "full_court",
+      "court": 1,
+      "start": "2026-12-11T17:00",
+      "status": "confirmed",
+      "booked_by": "P008",
+      "players": [
+        "P008",
+        "P002",
+        "P012"
+      ]
+    },
+    {
+      "id": "B066",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-11T18:00",
+      "status": "cancelled",
+      "coach": null,
+      "players": [
+        "P014"
+      ]
+    },
+    {
+      "id": "B067",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-11T18:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P010"
+      ]
+    },
+    {
+      "id": "B068",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-11T18:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P003",
+        "P006"
+      ]
+    },
+    {
+      "id": "B069",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-11T19:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P014"
+      ]
+    },
+    {
+      "id": "B070",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-11T19:30",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P008"
+      ]
+    },
+    {
+      "id": "B071",
+      "type": "full_court",
+      "court": 3,
+      "start": "2026-12-11T20:00",
+      "status": "confirmed",
+      "booked_by": "P009",
+      "players": [
+        "P009",
+        "P013",
+        "P002"
+      ]
+    },
+    {
+      "id": "B072",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-11T20:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P007"
+      ]
+    },
+    {
+      "id": "B073",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-12T09:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P003"
+      ]
+    },
+    {
+      "id": "B074",
+      "type": "full_court",
+      "court": 3,
+      "start": "2026-12-12T12:00",
+      "status": "confirmed",
+      "booked_by": "P011",
+      "players": [
+        "P011",
+        "P002",
+        "P014"
+      ]
+    },
+    {
+      "id": "B075",
+      "type": "full_court",
+      "court": 2,
+      "start": "2026-12-12T16:00",
+      "status": "confirmed",
+      "booked_by": "P002",
+      "players": [
+        "P002",
+        "P003",
+        "P006"
+      ]
+    },
+    {
+      "id": "B076",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-12T17:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P012",
+        "P005"
+      ]
+    },
+    {
+      "id": "B077",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-12T17:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P009"
+      ]
+    },
+    {
+      "id": "B078",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-12T18:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P001"
+      ]
+    },
+    {
+      "id": "B079",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-12T18:30",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P006"
+      ]
+    },
+    {
+      "id": "B080",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-12T19:00",
+      "status": "confirmed",
+      "coach": "C003",
+      "players": [
+        "P013"
+      ]
+    },
+    {
+      "id": "B081",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-12T19:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P014",
+        "P001"
+      ]
+    },
+    {
+      "id": "B082",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-12T20:00",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P003"
+      ]
+    },
+    {
+      "id": "B083",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-12T20:30",
+      "status": "confirmed",
+      "coach": "C003",
+      "players": [
+        "P005",
+        "P002"
+      ]
+    },
+    {
+      "id": "B084",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-13T08:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P007"
+      ]
+    },
+    {
+      "id": "B085",
+      "type": "individual",
+      "court": 1,
+      "start": "2026-12-13T09:30",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P014"
+      ]
+    },
+    {
+      "id": "B086",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-13T11:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P014",
+        "P006"
+      ]
+    },
+    {
+      "id": "B087",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-13T13:30",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P012",
+        "P003"
+      ]
+    },
+    {
+      "id": "B088",
+      "type": "full_court",
+      "court": 1,
+      "start": "2026-12-13T14:30",
+      "status": "confirmed",
+      "booked_by": "P011",
+      "players": [
+        "P011",
+        "P010",
+        "P001"
+      ]
+    },
+    {
+      "id": "B089",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-13T15:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P014"
+      ]
+    },
+    {
+      "id": "B090",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-13T16:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P013",
+        "P003"
+      ]
+    },
+    {
+      "id": "B091",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-13T18:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P009"
+      ]
+    },
+    {
+      "id": "B092",
+      "type": "full_court",
+      "court": 1,
+      "start": "2026-12-13T18:30",
+      "status": "confirmed",
+      "booked_by": "P003",
+      "players": [
+        "P003",
+        "P006",
+        "P014"
+      ]
+    },
+    {
+      "id": "B093",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-13T19:00",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P011"
+      ]
+    },
+    {
+      "id": "B094",
+      "type": "individual",
+      "court": 2,
+      "start": "2026-12-13T19:30",
+      "status": "confirmed",
+      "coach": "C002",
+      "players": [
+        "P012"
+      ]
+    },
+    {
+      "id": "B095",
+      "type": "individual",
+      "court": 3,
+      "start": "2026-12-13T20:00",
+      "status": "confirmed",
+      "coach": null,
+      "players": [
+        "P004"
+      ]
+    },
+    {
+      "id": "B096",
+      "type": "individual",
+      "court": 4,
+      "start": "2026-12-13T20:30",
+      "status": "confirmed",
+      "coach": "C001",
+      "players": [
+        "P007"
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "id": "T001",
+      "booking": "B001",
+      "player": "P009",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T002",
+      "booking": "B002",
+      "player": "P010",
+      "amount": 40000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T003",
+      "booking": "B004",
+      "player": "P006",
+      "amount": 20000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T004",
+      "booking": "B005",
+      "player": "P009",
+      "amount": 40000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T005",
+      "booking": "B006",
+      "player": "P011",
+      "amount": 40000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T006",
+      "booking": "B007",
+      "player": "P014",
+      "amount": 40000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T007",
+      "booking": "B009",
+      "player": "P012",
+      "amount": 40000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T008",
+      "booking": "B011",
+      "player": "P004",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T009",
+      "booking": "B012",
+      "player": "P008",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T010",
+      "booking": "B014",
+      "player": "P009",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T011",
+      "booking": "B015",
+      "player": "P008",
+      "amount": 40000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T012",
+      "booking": "B016",
+      "player": "P009",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T013",
+      "booking": "B018",
+      "player": "P014",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T014",
+      "booking": "B018",
+      "player": "P002",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T015",
+      "booking": "B019",
+      "player": "P001",
+      "amount": 40000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T016",
+      "booking": "B020",
+      "player": "P013",
+      "amount": 40000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T017",
+      "booking": "B021",
+      "player": "P011",
+      "amount": 40000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T018",
+      "booking": "B022",
+      "player": "P014",
+      "amount": 150000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T019",
+      "booking": "B023",
+      "player": "P006",
+      "amount": 20000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T020",
+      "booking": "B024",
+      "player": "P010",
+      "amount": 15000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T021",
+      "booking": "B025",
+      "player": "P004",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T022",
+      "booking": "B025",
+      "player": "P007",
+      "amount": 15000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T023",
+      "booking": "B027",
+      "player": "P011",
+      "amount": 150000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T024",
+      "booking": "B028",
+      "player": "P013",
+      "amount": 15000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T025",
+      "booking": "B029",
+      "player": "P003",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T026",
+      "booking": "B029",
+      "player": "P007",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T027",
+      "booking": "B030",
+      "player": "P014",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T028",
+      "booking": "B031",
+      "player": "P008",
+      "amount": 40000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T029",
+      "booking": "B032",
+      "player": "P009",
+      "amount": 40000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T030",
+      "booking": "B033",
+      "player": "P004",
+      "amount": 40000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T031",
+      "booking": "B034",
+      "player": "P008",
+      "amount": 40000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T032",
+      "booking": "B035",
+      "player": "P014",
+      "amount": 40000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T033",
+      "booking": "B036",
+      "player": "P013",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T034",
+      "booking": "B036",
+      "player": "P009",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T035",
+      "booking": "B037",
+      "player": "P002",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T036",
+      "booking": "B039",
+      "player": "P007",
+      "amount": 40000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T037",
+      "booking": "B042",
+      "player": "P007",
+      "amount": 150000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T038",
+      "booking": "B043",
+      "player": "P013",
+      "amount": 150000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T039",
+      "booking": "B044",
+      "player": "P002",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T040",
+      "booking": "B046",
+      "player": "P007",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T041",
+      "booking": "B047",
+      "player": "P012",
+      "amount": 40000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T042",
+      "booking": "B048",
+      "player": "P001",
+      "amount": 40000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T043",
+      "booking": "B049",
+      "player": "P005",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T044",
+      "booking": "B050",
+      "player": "P002",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T045",
+      "booking": "B051",
+      "player": "P014",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T046",
+      "booking": "B052",
+      "player": "P001",
+      "amount": 40000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T047",
+      "booking": "B053",
+      "player": "P013",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T048",
+      "booking": "B054",
+      "player": "P005",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T049",
+      "booking": "B054",
+      "player": "P004",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T050",
+      "booking": "B055",
+      "player": "P008",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T051",
+      "booking": "B057",
+      "player": "P007",
+      "amount": 20000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T052",
+      "booking": "B058",
+      "player": "P005",
+      "amount": 150000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T053",
+      "booking": "B059",
+      "player": "P012",
+      "amount": 40000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T054",
+      "booking": "B060",
+      "player": "P008",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T055",
+      "booking": "B060",
+      "player": "P007",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T056",
+      "booking": "B061",
+      "player": "P003",
+      "amount": 40000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T057",
+      "booking": "B062",
+      "player": "P011",
+      "amount": 40000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T058",
+      "booking": "B063",
+      "player": "P006",
+      "amount": 20000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T059",
+      "booking": "B064",
+      "player": "P010",
+      "amount": 40000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T060",
+      "booking": "B065",
+      "player": "P008",
+      "amount": 150000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T061",
+      "booking": "B066",
+      "player": "P014",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T062",
+      "booking": "B067",
+      "player": "P010",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T063",
+      "booking": "B068",
+      "player": "P003",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T064",
+      "booking": "B068",
+      "player": "P006",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T065",
+      "booking": "B069",
+      "player": "P014",
+      "amount": 40000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T066",
+      "booking": "B070",
+      "player": "P008",
+      "amount": 40000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T067",
+      "booking": "B071",
+      "player": "P009",
+      "amount": 75000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T068",
+      "booking": "B072",
+      "player": "P007",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T069",
+      "booking": "B073",
+      "player": "P003",
+      "amount": 40000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T070",
+      "booking": "B074",
+      "player": "P011",
+      "amount": 75000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T071",
+      "booking": "B075",
+      "player": "P002",
+      "amount": 150000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T072",
+      "booking": "B076",
+      "player": "P012",
+      "amount": 15000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T073",
+      "booking": "B076",
+      "player": "P005",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T074",
+      "booking": "B077",
+      "player": "P009",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T075",
+      "booking": "B081",
+      "player": "P001",
+      "amount": 20000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T076",
+      "booking": "B082",
+      "player": "P003",
+      "amount": 40000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T077",
+      "booking": "B083",
+      "player": "P005",
+      "amount": 40000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T078",
+      "booking": "B085",
+      "player": "P014",
+      "amount": 40000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T079",
+      "booking": "B086",
+      "player": "P014",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T080",
+      "booking": "B087",
+      "player": "P012",
+      "amount": 15000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T081",
+      "booking": "B087",
+      "player": "P003",
+      "amount": 30000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T082",
+      "booking": "B088",
+      "player": "P011",
+      "amount": 150000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T083",
+      "booking": "B090",
+      "player": "P013",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T084",
+      "booking": "B090",
+      "player": "P003",
+      "amount": 15000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T085",
+      "booking": "B091",
+      "player": "P009",
+      "amount": 30000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T086",
+      "booking": "B092",
+      "player": "P003",
+      "amount": 150000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T087",
+      "booking": "B093",
+      "player": "P011",
+      "amount": 40000,
+      "method": "card",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T088",
+      "booking": "B094",
+      "player": "P012",
+      "amount": 40000,
+      "method": "mobile money",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T089",
+      "booking": "B095",
+      "player": "P004",
+      "amount": 30000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    },
+    {
+      "id": "T090",
+      "booking": "B096",
+      "player": "P007",
+      "amount": 20000,
+      "method": "cash",
+      "when": "2026-12-06T15:29:51",
+      "kind": "payment"
+    }
+  ]
+}
