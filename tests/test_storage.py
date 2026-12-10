@@ -1,4 +1,4 @@
-"""Saving to JSON and loading it back: round trips, autosave, damaged files, and the menu's --file."""
+"""Saving to JSON and loading it back: round trips, autosave, damaged files, and the menu's file."""
 
 import json
 import os
